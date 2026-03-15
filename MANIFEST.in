@@ -1,0 +1,7 @@
+include requirements.txt
+include README.md
+recursive-include images *
+recursive-include sounds *
+recursive-include fonts *
+recursive-include config *
+recursive-include data *
