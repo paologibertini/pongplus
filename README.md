@@ -1,6 +1,6 @@
 # Pong Plus
 
-A modern Python Pygame implementation of Pong with powerups and events.
+A modern Python arcade implementation of Pong with powerups and events.
 
 ## Installation
 ```bash
