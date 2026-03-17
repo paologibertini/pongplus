@@ -4,14 +4,12 @@ A modern Python arcade implementation of Pong with powerups and events.
 
 ## Installation
 ```bash
-py -m venv .venv
-.venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
 ## Running the game
 ```bash
-py main.py
+python main.py
 ```
 
 Keys are:
